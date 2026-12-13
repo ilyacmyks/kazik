@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 310" fill="none">
+<defs>
+<linearGradient id="card" x1="94" y1="100" x2="205" y2="253" gradientUnits="userSpaceOnUse"><stop stop-color="#ffa091" /><stop offset=".12" stop-color="#e63945" /><stop offset=".4" stop-color="#a90c22" /><stop offset=".7" stop-color="#510716" /><stop offset="1" stop-color="#d82037" /></linearGradient>
+<linearGradient id="back" x1="80" y1="87" x2="172" y2="228" gradientUnits="userSpaceOnUse"><stop stop-color="#f34f58" /><stop offset=".5" stop-color="#690a19" /><stop offset="1" stop-color="#19050c" /></linearGradient>
+<linearGradient id="shine" x1="88" y1="104" x2="197" y2="256" gradientUnits="userSpaceOnUse"><stop stop-color="#fff1dc" /><stop offset=".35" stop-color="#ff7d7d" /><stop offset=".7" stop-color="#b62b3b" /><stop offset="1" stop-color="#ffd5bb" /></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ff4359" stop-opacity=".5" /><stop offset="1" stop-color="#ff263e" stop-opacity="0" /></radialGradient>
+<g id="spade"><path d="M0-18C-6-10-17-5-17 4c0 10 13 14 17 4 4 10 17 6 17-4C17-5 6-10 0-18Z" fill="currentColor" /><path d="M-2 5c0 10-1 12-7 17H9C3 17 2 15 2 5Z" fill="currentColor" /></g>
+</defs>
+<ellipse cx="155" cy="269" rx="116" ry="25" fill="url(#glow)" />
+<g transform="rotate(-22 147 172)">
+<rect x="65" y="83" width="100" height="168" rx="8" fill="url(#back)" stroke="url(#shine)" stroke-width="3" />
+<rect x="74" y="92" width="82" height="150" rx="3" stroke="#fa8080" stroke-opacity=".5" />
+<path d="m82 104 65 112m-65-89 63 107m-63-84 47 84m-47-57 31 57m-31-31 16 31m1-130 48 86m-29-86 29 53m-13-53 13 23" stroke="#f24d5d" stroke-width="5" opacity=".5" />
+</g>
+<g transform="rotate(-4 147 177)">
+<rect x="94" y="86" width="100" height="172" rx="8" fill="url(#card)" stroke="url(#shine)" stroke-width="3" />
+<path d="m107 115 8-17 8 17-8 18Z" fill="#ffe1d0" /><path d="m110 119 5-11 5 11-5 10Z" fill="#ffeddc" />
+<path d="m116 165 28-35 28 35-28 36Z" fill="#ffc5bd" />
+<path d="m144 131 28 34-28 36Z" fill="#e4656a" />
+</g>
+<g transform="rotate(14 178 189)">
+<rect x="137" y="99" width="104" height="171" rx="9" fill="url(#card)" stroke="url(#shine)" stroke-width="3" />
+<path d="M148 126h13l-6-18Zm3-5 4-10 4 10" stroke="#ffeadc" stroke-width="2" stroke-linejoin="round" />
+<use href="#spade" x="155" y="140" transform="translate(78 70) scale(.5)" color="#ffd8c7" />
+<use href="#spade" x="189" y="185" color="#ffb3af" />
+<path d="M189 167c-4 8-13 14-13 22 0 5 6 6 10 2" stroke="#ffe0cc" stroke-width="2" />
+<path d="m143 111 1 144M141 107h85" stroke="#ffdfc6" stroke-opacity=".6" stroke-width="2" stroke-linecap="round" />
+<use href="#spade" x="224" y="246" transform="translate(112 123) scale(.5)" color="#ffd8c7" />
+</g>
+</svg>

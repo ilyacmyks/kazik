@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 266">
+<defs><radialGradient id="g" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#52d39a"/><stop offset=".5" stop-color="#0f6b4a"/><stop offset="1" stop-color="#042a1f"/></radialGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="200" height="266" fill="url(#g)"/>
+<g opacity=".18" stroke="#fff" stroke-width="2"><path d="M100 112L400 112"/><path d="M100 112L377 227"/><path d="M100 112L312 324"/><path d="M100 112L215 389"/><path d="M100 112L100 412"/><path d="M100 112L-15 389"/><path d="M100 112L-112 324"/><path d="M100 112L-177 227"/><path d="M100 112L-200 112"/><path d="M100 112L-177 -3"/><path d="M100 112L-112 -100"/><path d="M100 112L-15 -165"/><path d="M100 112L100 -188"/><path d="M100 112L215 -165"/><path d="M100 112L312 -100"/><path d="M100 112L377 -3"/></g>
+<g><path d="M100 62c28 28 52 40 52 66 0 18-14 28-30 26-8-1-13-5-16-10 1 14 4 24 12 32H82c8-8 11-18 12-32-3 5-8 9-16 10-16 2-30-8-30-26 0-26 24-38 52-66z" fill="#f4fff9"/></g>
+<rect width="200" height="266" fill="url(#s)"/>
+<rect y="196" width="200" height="70" fill="#000" opacity=".28"/>
+<text x="100" y="236" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="22" fill="#fff" stroke="#042a1f" stroke-width="5" paint-order="stroke" letter-spacing="-.5">ROYAL ACE</text>
+</svg>

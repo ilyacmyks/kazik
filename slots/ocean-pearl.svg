@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 266">
+<defs><radialGradient id="g" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#6fe6e0"/><stop offset=".5" stop-color="#1789a8"/><stop offset="1" stop-color="#062d40"/></radialGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="200" height="266" fill="url(#g)"/>
+<g opacity=".18" stroke="#fff" stroke-width="2"><path d="M100 112L400 112"/><path d="M100 112L377 227"/><path d="M100 112L312 324"/><path d="M100 112L215 389"/><path d="M100 112L100 412"/><path d="M100 112L-15 389"/><path d="M100 112L-112 324"/><path d="M100 112L-177 227"/><path d="M100 112L-200 112"/><path d="M100 112L-177 -3"/><path d="M100 112L-112 -100"/><path d="M100 112L-15 -165"/><path d="M100 112L100 -188"/><path d="M100 112L215 -165"/><path d="M100 112L312 -100"/><path d="M100 112L377 -3"/></g>
+<g><path d="M52 128c0-30 22-44 48-44s48 14 48 44c0 18-22 32-48 32s-48-14-48-32z" fill="#d6fbff" stroke="#fff" stroke-width="4"/><circle cx="100" cy="112" r="20" fill="#fff"/><circle cx="94" cy="106" r="6" fill="#c7f3ff"/></g>
+<rect width="200" height="266" fill="url(#s)"/>
+<rect y="196" width="200" height="70" fill="#000" opacity=".28"/>
+<text x="100" y="236" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="22" fill="#fff" stroke="#062d40" stroke-width="5" paint-order="stroke" letter-spacing="-.5">OCEAN PEARL</text>
+</svg>

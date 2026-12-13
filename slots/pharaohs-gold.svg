@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 266">
+<defs><radialGradient id="g" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#ffd36b"/><stop offset=".5" stop-color="#c07a14"/><stop offset="1" stop-color="#3d2204"/></radialGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="200" height="266" fill="url(#g)"/>
+<g opacity=".18" stroke="#fff" stroke-width="2"><path d="M100 112L400 112"/><path d="M100 112L377 227"/><path d="M100 112L312 324"/><path d="M100 112L215 389"/><path d="M100 112L100 412"/><path d="M100 112L-15 389"/><path d="M100 112L-112 324"/><path d="M100 112L-177 227"/><path d="M100 112L-200 112"/><path d="M100 112L-177 -3"/><path d="M100 112L-112 -100"/><path d="M100 112L-15 -165"/><path d="M100 112L100 -188"/><path d="M100 112L215 -165"/><path d="M100 112L312 -100"/><path d="M100 112L377 -3"/></g>
+<g><path d="M100 56l60 96H40z" fill="#ffe29a" stroke="#fff2c8" stroke-width="4" stroke-linejoin="round"/><path d="M100 56l60 96h-60z" fill="#c07a14" opacity=".55"/><circle cx="100" cy="112" r="9" fill="#3d2204"/></g>
+<rect width="200" height="266" fill="url(#s)"/>
+<rect y="196" width="200" height="70" fill="#000" opacity=".28"/>
+<text x="100" y="236" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="18" fill="#fff" stroke="#3d2204" stroke-width="5" paint-order="stroke" letter-spacing="-.5">PHARAOH&#8217;S GOLD</text>
+</svg>

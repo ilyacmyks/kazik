@@ -1,0 +1,9 @@
+{"v":1,"t":"tick","l":"claude:ae6c87b318c78a3f1","g":"claude","n":"subagent 78a3f1","m":29953352,"c":1,"tools":{"Bash":1}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953352,"c":11,"tools":{"Bash":11}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953353,"c":8,"tools":{"Bash":8}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953354,"c":8,"tools":{"Write":1,"Bash":7}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953355,"c":6,"tools":{"Bash":6}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953356,"c":7,"tools":{"Bash":4,"Read":2,"Edit":1}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953357,"c":15,"tools":{"Edit":9,"Read":6}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953358,"c":14,"tools":{"Edit":6,"Read":8}}
+{"v":1,"t":"tick","l":"claude:main","g":"claude","n":"claude (main)","m":29953359,"c":11,"tools":{"Read":4,"Edit":3,"Bash":2,"PowerShell":2}}

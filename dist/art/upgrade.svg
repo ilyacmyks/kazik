@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 310" fill="none">
+<defs>
+<linearGradient id="red" x1="75" y1="105" x2="224" y2="157" gradientUnits="userSpaceOnUse"><stop stop-color="#ffb095"/><stop offset=".12" stop-color="#f12b36"/><stop offset=".43" stop-color="#7d0617"/><stop offset=".61" stop-color="#fa303c"/><stop offset="1" stop-color="#520914"/></linearGradient>
+<linearGradient id="edge" x1="50" y1="140" x2="250" y2="140" gradientUnits="userSpaceOnUse"><stop stop-color="#fff0dc"/><stop offset=".22" stop-color="#e94147"/><stop offset=".48" stop-color="#ffe9dd"/><stop offset=".7" stop-color="#72121e"/><stop offset="1" stop-color="#f77775"/></linearGradient>
+<linearGradient id="dark" x1="63" y1="150" x2="232" y2="190" gradientUnits="userSpaceOnUse"><stop stop-color="#c0303b"/><stop offset=".4" stop-color="#3d0910"/><stop offset="1" stop-color="#19060d"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#ff2b42" stop-opacity=".45"/><stop offset="1" stop-color="#ff2b42" stop-opacity="0"/></radialGradient>
+<g id="chevron"><path d="m57 136 93-94 93 94-24 23-69-69-69 69Z" fill="url(#red)" stroke="#ff7269" stroke-width="2"/><path d="m57 136 24 23 69-69 69 69 24-23v17l-24 24-69-68-69 68-24-24Z" fill="url(#dark)"/><path d="m58 136 92-94 93 94-24 23-69-69-69 69Z" stroke="url(#edge)" stroke-width="4"/><path d="m77 134 73-75 74 75M150 93v16M81 159v17M219 159v17" stroke="#ffd6c5" stroke-opacity=".8" stroke-width="2"/></g>
+</defs>
+<ellipse cx="150" cy="250" rx="135" ry="52" fill="url(#glow)"/>
+<use href="#chevron" transform="translate(0 113) scale(1 .86)"/>
+<use href="#chevron" transform="translate(0 60) scale(1 .91)"/>
+<use href="#chevron"/>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 266">
+<defs><radialGradient id="g" cx="50%" cy="38%" r="75%"><stop offset="0" stop-color="#ff6b6b"/><stop offset=".5" stop-color="#b0182f"/><stop offset="1" stop-color="#35050f"/></radialGradient>
+<linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset=".4" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<rect width="200" height="266" fill="url(#g)"/>
+<g opacity=".18" stroke="#fff" stroke-width="2"><path d="M100 112L400 112"/><path d="M100 112L377 227"/><path d="M100 112L312 324"/><path d="M100 112L215 389"/><path d="M100 112L100 412"/><path d="M100 112L-15 389"/><path d="M100 112L-112 324"/><path d="M100 112L-177 227"/><path d="M100 112L-200 112"/><path d="M100 112L-177 -3"/><path d="M100 112L-112 -100"/><path d="M100 112L-15 -165"/><path d="M100 112L100 -188"/><path d="M100 112L215 -165"/><path d="M100 112L312 -100"/><path d="M100 112L377 -3"/></g>
+<g><path d="M64 88l20-26h32l20 26-36 62z" fill="#ffe0e0" stroke="#fff" stroke-width="4" stroke-linejoin="round"/><path d="M64 88h72M84 62l16 26 16-26M100 88v62" fill="none" stroke="#e0405a" stroke-width="4"/></g>
+<rect width="200" height="266" fill="url(#s)"/>
+<rect y="196" width="200" height="70" fill="#000" opacity=".28"/>
+<text x="100" y="236" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-style="italic" font-size="22" fill="#fff" stroke="#35050f" stroke-width="5" paint-order="stroke" letter-spacing="-.5">RUBY MINE</text>
+</svg>
