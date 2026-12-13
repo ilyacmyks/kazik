@@ -1,6 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import Footer from "./Footer";
 
+// Helper to get correct asset path with base URL for GitHub Pages
+const baseUrl = import.meta.env.BASE_URL || "/";
+const asset = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
+
 type IconName =
   | "search"
   | "casino"
@@ -45,13 +49,13 @@ function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
     name === "slot-diamond"
   ) {
     const assets = {
-      lightning: "/icons/lightning-svgrepo-com.svg",
-      people: "/icons/people-svgrepo-com-filled.svg",
-      apps: "/icons/app-apps-applications-tiles-svgrepo-com.svg",
-      "header-gift": "/icons/gift-svgrepo-com.svg",
-      "header-cup": "/icons/cup-1-svgrepo-com.svg",
-      "game-controller": "/icons/game-poker-chip-svgrepo-com.svg",
-      "slot-diamond": "/icons/diamond-game-svgrepo-com.svg",
+      lightning: asset("icons/lightning-svgrepo-com.svg"),
+      people: asset("icons/people-svgrepo-com-filled.svg"),
+      apps: asset("icons/app-apps-applications-tiles-svgrepo-com.svg"),
+      "header-gift": asset("icons/gift-svgrepo-com.svg"),
+      "header-cup": asset("icons/cup-1-svgrepo-com.svg"),
+      "game-controller": asset("icons/game-poker-chip-svgrepo-com.svg"),
+      "slot-diamond": asset("icons/diamond-game-svgrepo-com.svg"),
     };
     return (
       <span
@@ -133,7 +137,7 @@ function Icon({ name, size = 18 }: { name: IconName; size?: number }) {
 }
 
 // Cases uses a raster render; the other games use SVG artwork
-const artSrc = (art: string) => (art === "cases" ? "/art/cases.png" : `/art/${art}.svg`);
+const artSrc = (art: string) => (art === "cases" ? asset("art/cases.png") : asset(`art/${art}.svg`));
 
 // Sample activity counts, consistent with the homepage's demo activity data.
 const slots = [
@@ -188,14 +192,14 @@ const games = [
 ];
 // Fictional demo profiles with illustrative stock portraits, not real player accounts.
 const players = [
-  { name: "alex.r", avatar: "/avatars/alex.jpg", amount: "12.80" },
-  { name: "marina_92", avatar: "/avatars/marina.jpg", amount: "8.25" },
-  { name: "daniel.k", avatar: "/avatars/daniel.jpg", amount: "24.00" },
-  { name: "chris_84", avatar: "/avatars/chris.jpg", amount: "6.40" },
-  { name: "sofia.m", avatar: "/avatars/sofia.jpg", amount: "18.50" },
-  { name: "tom_w", avatar: "/avatars/tom.jpg", amount: "3.60" },
-  { name: "nina.07", avatar: "/avatars/nina.jpg", amount: "10.20" },
-  { name: "james_h", avatar: "/avatars/james.jpg", amount: "15.00" },
+  { name: "alex.r", avatar: asset("avatars/alex.jpg"), amount: "12.80" },
+  { name: "marina_92", avatar: asset("avatars/marina.jpg"), amount: "8.25" },
+  { name: "daniel.k", avatar: asset("avatars/daniel.jpg"), amount: "24.00" },
+  { name: "chris_84", avatar: asset("avatars/chris.jpg"), amount: "6.40" },
+  { name: "sofia.m", avatar: asset("avatars/sofia.jpg"), amount: "18.50" },
+  { name: "tom_w", avatar: asset("avatars/tom.jpg"), amount: "3.60" },
+  { name: "nina.07", avatar: asset("avatars/nina.jpg"), amount: "10.20" },
+  { name: "james_h", avatar: asset("avatars/james.jpg"), amount: "15.00" },
 ];
 const bets = [
   { game: "Crash", avatar: 0, bet: 3.1, multiplier: 0, payout: 0 },
@@ -216,7 +220,7 @@ const promotionSlides = [
   {
     name: "Cashback",
     heading: ["Remember the cashback?", "For every action!"],
-    image: "/art/cashback-banner-2.png",
+    image: asset("art/cashback-banner-2.png"),
     fullBleed: true,
     alt: "Red-haired woman in a green suit and hat holding banknotes beneath a rainbow",
     action: "Spin",
@@ -227,7 +231,7 @@ const promotionSlides = [
   {
     name: "Daily wheel",
     heading: ["Daily wheel", "Try your luck for free"],
-    image: "/art/wheel.svg",
+    image: asset("art/wheel.svg"),
     alt: "Sculpted green daily prize wheel",
     action: "Spin",
     icon: "casino" as IconName,
@@ -237,7 +241,7 @@ const promotionSlides = [
   {
     name: "Community",
     heading: ["Telegram", "Promo-codes & offers"],
-    image: "/art/community.svg",
+    image: asset("art/community.svg"),
     alt: "Purple treasure chest and floating paper plane",
     action: "Discover more",
     icon: "plane" as IconName,
@@ -400,7 +404,7 @@ export default function App() {
             >
               <span className="rail-glyph">
                 {item.label === "Casino" ? (
-                  <img className="rail-chest" src="/art/loot-chest-2.png" alt="" />
+                  <img className="rail-chest" src={asset("art/loot-chest-2.png")} alt="" />
                 ) : (
                   <Icon name={item.icon} size={16} />
                 )}
@@ -416,7 +420,7 @@ export default function App() {
             aria-label="Language: English"
             onClick={() => setToast("Language set to English")}
           >
-            <img className="flag-icon" src="/icons/flag-en.svg" alt="" />
+            <img className="flag-icon" src={asset("icons/flag-en.svg")} alt="" />
             <span className="rail-item-label">English</span>
           </button>
           <div className="sound-control">
@@ -470,7 +474,7 @@ export default function App() {
               setQuery("");
             }}
           >
-            <img src="/art/logo-2.png" alt="" />
+            <img src={asset("art/logo-2.png")} alt="" />
           </a>
           <nav className="header-tabs" aria-label="Main navigation">
             {(
@@ -504,7 +508,7 @@ export default function App() {
                   showPromo("Your balance", "Your available balance at a glance: 1,919.49.")
                 }
               >
-                <img className="coin" src="/art/coin-2.png" alt="" />
+                <img className="coin" src={asset("art/coin-2.png")} alt="" />
                 <strong>1,919.49</strong>
                 <Icon name="chevron" size={11} />
               </button>
@@ -517,7 +521,7 @@ export default function App() {
                 showPromo("Make yourself at home", "Discover something new, explore the originals.")
               }
             >
-              <img src="/art/blackjack.svg" alt="" />
+              <img src={asset("art/blackjack.svg")} alt="" />
               <svg className="profile-progress" viewBox="0 0 40 40" aria-hidden="true">
                 <path
                   className="profile-progress-track"
@@ -610,7 +614,7 @@ export default function App() {
                     <span>{player.name}</span>
                     <strong>
                       {player.amount}
-                      <img className="tiny-coin" src="/art/coin-2.png" alt="" />
+                      <img className="tiny-coin" src={asset("art/coin-2.png")} alt="" />
                     </strong>
                   </div>
                 </div>
@@ -667,7 +671,7 @@ export default function App() {
               <div className="wheel-promo small-promo">
                 <img
                   className="promo-background"
-                  src="/art/wheel-banner.png"
+                  src={asset("art/wheel-banner.png")}
                   alt="Sculpted green daily prize wheel"
                 />
                 <div className="small-promo-copy">
@@ -689,7 +693,7 @@ export default function App() {
               <div className="community-promo small-promo">
                 <img
                   className="promo-background"
-                  src="/art/community-banner.png"
+                  src={asset("art/community-banner.png")}
                   alt="Purple treasure chest and floating paper plane"
                 />
                 <div className="small-promo-copy">
@@ -775,7 +779,7 @@ export default function App() {
                   }
                 >
                   <span className="slot-cover">
-                    <img src={`/slots/${slot.slug}.png`} alt="" />
+                    <img src={asset(`slots/${slot.slug}.png`)} alt="" />
                   </span>
                   <span className="slot-playing" title="Sample player count">
                     <i aria-hidden="true" />
@@ -932,7 +936,7 @@ export default function App() {
                       <td>
                         <span className="amount">
                           {amountFormatter.format(bet.bet)}
-                          <img className="tiny-coin" src="/art/coin-2.png" alt="" />
+                          <img className="tiny-coin" src={asset("art/coin-2.png")} alt="" />
                         </span>
                       </td>
                       <td className={`multiplier ${bet.multiplier ? "positive" : "muted"}`}>
@@ -941,7 +945,7 @@ export default function App() {
                       <td>
                         <span className={`amount ${bet.payout ? "positive" : ""}`}>
                           {amountFormatter.format(bet.payout)}
-                          <img className="tiny-coin" src="/art/coin-2.png" alt="" />
+                          <img className="tiny-coin" src={asset("art/coin-2.png")} alt="" />
                         </span>
                       </td>
                     </tr>

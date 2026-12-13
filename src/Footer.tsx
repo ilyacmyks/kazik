@@ -1,6 +1,10 @@
 import { useState } from "react";
 import type { ReactNode } from "react";
 
+// Helper to get correct asset path with base URL for GitHub Pages
+const baseUrl = import.meta.env.BASE_URL || "/";
+const asset = (path: string) => `${baseUrl}${path.replace(/^\//, "")}`;
+
 type FooterProps = {
   onInfo: (title: string, text: string) => void;
   onToast: (text: string) => void;
@@ -139,7 +143,7 @@ export default function Footer({ onInfo, onToast, onCategory }: FooterProps) {
       </section>
 
       <div className="footer-brandbar">
-        <img src="/art/logo-2.png" alt="2lose" className="footer-logo" />
+        <img src={asset("art/logo-2.png")} alt="2lose" className="footer-logo" />
         <span className="footer-rule" aria-hidden="true" />
         <button
           className="footer-square"
@@ -162,7 +166,7 @@ export default function Footer({ onInfo, onToast, onCategory }: FooterProps) {
             </>
           }
           note="Available for Android and iOS"
-          icon={<img src="/art/logo-2.png" alt="" />}
+          icon={<img src={asset("art/logo-2.png")} alt="" />}
           action="Install"
           onClick={() => onToast("The mobile app is coming soon.")}
         />
